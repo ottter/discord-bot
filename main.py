@@ -25,7 +25,7 @@ ENV_ALIASES = ('DISCORD_TOKEN',)   # also read bare, for injected secrets
 # '!' and 'no' are valid YAML that parses to something else entirely.
 VERBATIM_KEYS = frozenset({'DISCORD_TOKEN', 'PRIMARY_ACCOUNT_PREFIX', 'DEV_ACCOUNT_PREFIX'})
 
-EXTENSION_EXCLUSIONS = ('help',)
+EXTENSION_EXCLUSIONS = ()
 
 log = logging.getLogger('discord.bot')
 
