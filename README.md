@@ -115,6 +115,13 @@ Actions does this on every push to main, and on `v*` tags — see
 
 -----------------------
 
+## Help
+
+Use `/help` to see the loaded commands or `/help topic:krillion` to look up
+one group. Slash replies are private. The text form uses your configured
+prefix and replies in the channel: `,help` by default, or `.help krillion`
+if you've set the prefix to `.`.
+
 ## Layout
 
     main.py                  entry point: config, logging, startup
